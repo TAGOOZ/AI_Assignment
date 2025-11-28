@@ -1,0 +1,39 @@
+# Claude Code artifacts
+.claude/
+*.claude*
+claude_*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# DSPy compiled models
+*.pkl
+
+# Logs
+*.log
+
+# Results
+outputs_*.jsonl
+results*.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (keep sample questions)
+!sample_questions_hybrid_eval.jsonl
